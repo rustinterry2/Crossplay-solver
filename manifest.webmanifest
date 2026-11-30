@@ -1,0 +1,25 @@
+{
+  "id": "./",
+  "name": "Crossplay Solver",
+  "short_name": "Crossplay Solver",
+  "description": "Recognize Crossplay boards and find high-scoring moves offline.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f6f8fb",
+  "theme_color": "#f6f8fb",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
